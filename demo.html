@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flex Hands-on</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+
+    /* Full-width horizontal navigation menu */
+    nav {
+      display: flex;
+      justify-content: space-around; /* even spacing */
+      background: #eee;
+      padding: 15px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #0077cc;
+    }
+
+    /* Sections side by side */
+    .container {
+      display: flex;
+      gap: 20px; /* spacing between sections */
+      margin-top: 20px;
+    }
+
+    .section {
+      flex: 1; /* equal width */
+      padding: 20px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      background: #f9f9f9;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Skills</a>
+    <a href="#">Projects</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <!-- Sections side by side -->
+  <div class="container">
+    <div class="section">
+      <h2>About</h2>
+      <p>This section contains information about me.</p>
+    </div>
+    <div class="section">
+      <h2>Skills</h2>
+      <p>This section contains my technical skills.</p>
+    </div>
+  </div>
+
+</body>
+</html>
